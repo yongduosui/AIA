@@ -1,0 +1,40 @@
+cell: MB_GAT_AIA
+implementation: packed
+metric: accuracy
+seeds:
+- 871103
+- 871109
+- 871121
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 15
+  alpha: 0.1
+  arch: GAT
+  areg: 0.5
+  attack_lr: 0.002
+  batch: 512
+  clip: 0
+  creg: 1.0
+  degree: sqrt
+  dis: 0.2
+  drop: 0.3
+  edge_ratio: 0.8
+  epochs: 80
+  heads: 8
+  hidden: 128
+  layers: 4
+  lr: 0.002
+  m: 2
+  method: AIA
+  mix: 2.0
+  mol: false
+  ogb_root: false
+  pool: max
+  ratio: 0.65
+  renorm: true
+  sched: cos
+  step: 0.002
+  task: MB
+  theta: 0.5
+  warm: 5
+  wd: 5.0e-06

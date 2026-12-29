@@ -1,0 +1,39 @@
+cell: MS_GAT_ERM
+implementation: packed
+metric: accuracy
+seeds:
+- 871103
+- 871109
+- 871121
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 0
+  alpha: 0.1
+  arch: GAT
+  areg: 0.5
+  attack_lr: 0.005
+  attdrop: 0.0
+  batch: 512
+  creg: 1.0
+  degree: raw
+  dis: 0.2
+  drop: 0.5
+  edge_ratio: 0.8
+  epochs: 100
+  heads: 4
+  hidden: 300
+  layers: 4
+  lr: 0.001
+  m: 3
+  method: ERM
+  mix: 1.0
+  mol: false
+  ogb_root: false
+  pool: mean
+  ratio: 0.5
+  renorm: true
+  sched: cos
+  step: 0.008
+  task: MS
+  theta: 0.5
+  wd: 5.0e-06

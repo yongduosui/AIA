@@ -1,0 +1,41 @@
+cell: MS_GCN_AIA
+implementation: packed
+metric: accuracy
+seeds:
+- 571101
+- 571103
+- 571109
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 0
+  alpha: 0.1
+  arch: GCN
+  areg: 0.5
+  attack_lr: 0.001
+  batch: 512
+  clip: 2.0
+  creg: 0.5
+  degree: sqrt
+  dis: 0.2
+  drop: 0.3
+  edge_ratio: 1.0
+  epochs: 100
+  heads: 4
+  hidden: 128
+  layers: 4
+  lr: 0.001
+  m: 3
+  method: AIA
+  mix: 1.0
+  mol: false
+  ogb_root: false
+  pool: mean
+  ratio: 0.65
+  renorm: true
+  sched: cos
+  step: 0.008
+  tail: causal
+  task: MS
+  theta: 0.5
+  warm: 5
+  wd: 0.0

@@ -1,0 +1,45 @@
+cell: BS_GIN_Mix
+implementation: packed
+metric: roc_auc
+seeds:
+- 571101
+- 571103
+- 571109
+- 571121
+- 571139
+- 571149
+- 571163
+- 571177
+- 571199
+- 571209
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 0
+  alpha: 0.1
+  arch: GIN
+  areg: 0.5
+  attack_lr: 0.005
+  batch: 128
+  creg: 0.5
+  degree: false
+  dis: 0.5
+  drop: 0.0
+  edge_ratio: 1.0
+  epochs: 100
+  heads: 4
+  hidden: 32
+  layers: 4
+  lr: 0.005
+  m: 3
+  method: Mix
+  mix: 1.5
+  mol: true
+  ogb_root: false
+  pool: sum
+  ratio: 0.5
+  renorm: true
+  sched: step
+  step: 0.008
+  task: BS
+  theta: 0.5
+  wd: 0.0

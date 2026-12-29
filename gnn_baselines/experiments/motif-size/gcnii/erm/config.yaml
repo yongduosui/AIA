@@ -1,0 +1,26 @@
+cell: MS_GCNII_ERM
+implementation: pyg_gcn2
+metric: accuracy
+seeds:
+- 571101
+- 571103
+- 571109
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 70
+  alpha: 0.1
+  arch: GCNII
+  batch: 512
+  degree: false
+  drop: 0.5
+  epochs: 100
+  heads: 4
+  hidden: 300
+  layers: 4
+  lr: 0.001
+  method: ERM
+  pool: mean
+  sched: cos
+  task: MS
+  theta: 0.5
+  wd: 5.0e-06

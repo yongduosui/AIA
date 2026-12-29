@@ -1,0 +1,34 @@
+cell: MB_GAT_Mix
+implementation: degree_loader
+metric: accuracy
+seeds:
+- 871103
+- 871109
+- 871121
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 70
+  arch: GAT
+  areg: 0.5
+  attack_lr: 0.005
+  attdrop: 0.0
+  batch: 32
+  creg: 1.0
+  degree: sqrt
+  dis: 0.2
+  drop: 0.5
+  edge_ratio: 0.8
+  epochs: 100
+  heads: 4
+  hidden: 128
+  layers: 4
+  lr: 0.001
+  m: 2
+  method: Mix
+  mix: 2.0
+  pool: mean
+  ratio: 0.5
+  sched: cos
+  step: 0.002
+  task: MB
+  wd: 5.0e-06

@@ -1,0 +1,47 @@
+cell: MS_GIN_AIA
+implementation: packed
+metric: accuracy
+seeds:
+- 571101
+- 571103
+- 571109
+- 571121
+- 571139
+- 571149
+- 571163
+- 571177
+- 571199
+- 571209
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 0
+  alpha: 0.1
+  arch: GIN
+  areg: 0.05
+  attack_lr: 0.01
+  batch: 256
+  clip: 0
+  creg: 0.2
+  degree: false
+  dis: 0.3
+  drop: 0.2
+  edge_ratio: 0.6
+  epochs: 120
+  heads: 4
+  hidden: 192
+  layers: 4
+  lr: 0.005
+  m: 3
+  method: AIA
+  mix: 1.0
+  mol: false
+  ogb_root: false
+  pool: mean
+  ratio: 0.8
+  renorm: false
+  sched: cos
+  step: 0.008
+  task: MS
+  theta: 0.5
+  warm: 0
+  wd: 1.0e-05

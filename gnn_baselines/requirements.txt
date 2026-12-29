@@ -1,0 +1,4 @@
+-r requirements-check.txt
+torch>=2.6,<3
+torch-geometric==2.6.1
+gdown>=5,<6

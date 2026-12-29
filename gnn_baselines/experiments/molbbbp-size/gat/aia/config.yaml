@@ -1,0 +1,40 @@
+cell: BS_GAT_AIA
+implementation: packed
+metric: roc_auc
+seeds:
+- 671101
+- 671113
+- 671117
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 0
+  alpha: 0.1
+  arch: GAT
+  areg: 0.5
+  attack_lr: 0.002
+  batch: 64
+  clip: 0
+  creg: 0.5
+  degree: false
+  dis: 0.5
+  drop: 0.15
+  edge_ratio: 1.0
+  epochs: 90
+  heads: 4
+  hidden: 32
+  layers: 4
+  lr: 0.003
+  m: 3
+  method: AIA
+  mix: 1.0
+  mol: true
+  ogb_root: false
+  pool: mean
+  ratio: 0.7
+  renorm: true
+  sched: cos
+  step: 0.001
+  task: BS
+  theta: 0.5
+  warm: 0
+  wd: 5.0e-06

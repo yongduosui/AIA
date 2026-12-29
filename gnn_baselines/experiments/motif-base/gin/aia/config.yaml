@@ -1,0 +1,36 @@
+cell: MB_GIN_AIA
+implementation: official_motif
+metric: accuracy
+seeds:
+- 571101
+- 571103
+- 571109
+- 571121
+- 571139
+- 571149
+- 571163
+- 571177
+- 571199
+- 571209
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 70
+  arch: GIN
+  attack_lr: 0.005
+  batch: 32
+  degree: false
+  drop: 0.5
+  epochs: 100
+  hidden: 300
+  layers: 2+2
+  lr: 0.001
+  method: AIA
+  pool: mean
+  sched: cos
+  task: MB
+  wd: 5.0e-06
+  ratio: 0.5
+  edge_ratio: 0.8
+  dis: 0.2
+  creg: 1.0
+  areg: 0.5

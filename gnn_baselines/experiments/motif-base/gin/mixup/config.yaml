@@ -1,0 +1,45 @@
+cell: MB_GIN_Mix
+implementation: packed
+metric: accuracy
+seeds:
+- 571101
+- 571103
+- 571109
+- 571121
+- 571139
+- 571149
+- 571163
+- 571177
+- 571199
+- 571209
+selection: first_validation_maximum_after_excluded_epochs
+parameters:
+  after: 0
+  alpha: 0.1
+  arch: GIN
+  areg: 0.5
+  attack_lr: 0.005
+  batch: 512
+  creg: 1.0
+  degree: false
+  dis: 0.2
+  drop: 0.5
+  edge_ratio: 0.8
+  epochs: 200
+  heads: 4
+  hidden: 300
+  layers: 4
+  lr: 0.001
+  m: 3
+  method: Mix
+  mix: 0.5
+  mol: false
+  ogb_root: false
+  pool: mean
+  ratio: 0.5
+  renorm: true
+  sched: step
+  step: 0.008
+  task: MB
+  theta: 0.5
+  wd: 1.0e-05
