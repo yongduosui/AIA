@@ -3,7 +3,7 @@ We provide a detailed code for "Unleashing the Power of Graph Data Augmentation 
 
 Yongduo Sui, Qitian Wu, Jiancan Wu, Qing Cui, Longfei Li, Jun Zhou, Xiang Wang, Xiangnan He.
 
-In NeurIPS 2023: https://arxiv.org/pdf/2211.02843.
+Paper Link: https://arxiv.org/pdf/2211.02843
 
 ## Installations
 Main packages: PyTorch, Pytorch Geometric, OGB.
